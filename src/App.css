@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.theme-text-primary {
+  @apply text-green-600;
+}
+
+.theme-text-primary-dark {
+  @apply text-green-700;
+}
+
+.theme-bg-primary {
+  @apply bg-green-600;
+}
+
+.theme-border-primary {
+  @apply border-green-600;
+}
+
+.theme-ring-primary {
+  @apply ring-green-500;
+}
+
+/* Blue Theme */
+.theme-blue .theme-text-primary {
+  @apply text-blue-600;
+}
+
+.theme-blue .theme-text-primary-dark {
+  @apply text-blue-700;
+}
+
+.theme-blue .theme-bg-primary {
+  @apply bg-blue-600;
+}
+
+.theme-blue .theme-border-primary {
+  @apply border-blue-600;
+}
+
+.theme-blue .theme-ring-primary {
+  @apply ring-blue-500;
+}
+
+/* Purple Theme */
+.theme-purple .theme-text-primary {
+  @apply text-purple-600;
+}
+
+.theme-purple .theme-text-primary-dark {
+  @apply text-purple-700;
+}
+
+.theme-purple .theme-bg-primary {
+  @apply bg-purple-600;
+}
+
+.theme-purple .theme-border-primary {
+  @apply border-purple-600;
+}
+
+.theme-purple .theme-ring-primary {
+  @apply ring-purple-500;
+}
+
+/* Red Theme */
+.theme-red .theme-text-primary {
+  @apply text-red-600;
+}
+
+.theme-red .theme-text-primary-dark {
+  @apply text-red-700;
+}
+
+.theme-red .theme-bg-primary {
+  @apply bg-red-600;
+}
+
+.theme-red .theme-border-primary {
+  @apply border-red-600;
+}
+
+.theme-red .theme-ring-primary {
+  @apply ring-red-500;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.hero-pattern {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.parallax {
+  will-change: transform;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
