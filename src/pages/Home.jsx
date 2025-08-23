@@ -75,14 +75,15 @@ const Home = () => {
   return (
     <div className="overflow-hidden">
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center gradient-bg hero-pattern">
+      <section className="relative min-h-screen flex items-center gradient-bg hero-pattern">
         <div className="absolute inset-0 bg-black/40"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-12">
+          {/* Content on the left */}
           <motion.div
-            initial={{ opacity: 0, y: 50 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, x: -50 }}
+            animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="space-y-8"
+            className="flex-1 text-left space-y-8"
           >
             <motion.h1 
               className="text-4xl md:text-6xl lg:text-7xl font-bold text-white text-shadow leading-tight"
@@ -95,7 +96,7 @@ const Home = () => {
             </motion.h1>
             
             <motion.p 
-              className="text-xl md:text-2xl text-gray-200 max-w-3xl mx-auto leading-relaxed"
+              className="text-xl md:text-2xl text-gray-200 max-w-3xl leading-relaxed"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.4 }}
@@ -104,41 +105,42 @@ const Home = () => {
               Join 25,000+ successful students who achieved their dreams with us.
             </motion.p>
 
-              <motion.div 
-                className="flex flex-col sm:flex-row gap-4 justify-center items-center"
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.6 }}
+            <motion.div 
+              className="flex flex-col sm:flex-row gap-4 justify-start items-start"
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.6 }}
+            >
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="theme-bg-primary text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center space-x-2 hover:opacity-90 transition-opacity shadow-xl"
               >
-                <motion.button
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="theme-bg-primary text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center space-x-2 hover:opacity-90 transition-opacity shadow-xl"
-                >
-                  <span>Start Your Journey</span>
-                  <ArrowRight className="h-5 w-5" />
-                </motion.button>
-                
-                <motion.button
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-gray-900 transition-colors"
-                >
-                  Watch Success Stories
-                </motion.button>
-              </motion.div>
+                <span>Start Your Journey</span>
+                <ArrowRight className="h-5 w-5" />
+              </motion.button>
+              
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-gray-900 transition-colors"
+              >
+                Watch Success Stories
+              </motion.button>
+            </motion.div>
           </motion.div>
 
+          {/* Image on the right */}
           <motion.div
-            initial={{ opacity: 0, y: 100 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 1, delay: 0.8 }}
-            className="mt-16"
+            className="flex-1 flex justify-center lg:justify-end"
           >
             <img
               src="https://images.pexels.com/photos/5940721/pexels-photo-5940721.jpeg?auto=compress&cs=tinysrgb&w=1200"
               alt="Students studying"
-              className="mx-auto rounded-2xl shadow-2xl max-w-4xl w-full float-animation"
+              className="rounded-2xl shadow-2xl max-w-md lg:max-w-lg w-full float-animation"
             />
           </motion.div>
         </div>
